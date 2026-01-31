@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form-container" style="font-family: sans-serif; padding: 20px; width: 350px;">
+  <label>Email</label><br>
+  <input type="text" id="emailInput" placeholder="Example@email.com" style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: 1px solid #000;">
+  <p id="emailError" style="color: red; font-size: 14px;">Make sure email is more than 3 characters and has @ and a .</p>
+
+  <br><label>Password</label><br>
+  <input type="password" id="passInput" placeholder="Your Password" style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: 1px solid #000;">
+  <p id="passError" style="color: red; font-size: 14px;">Make sure password is more than 8 characters.</p>
+
+  <p id="successMsg" style="color: green; font-size: 14px; display: none;">All good to go!</p>
+
+  <button id="submitBtn" style="padding: 10px 20px; background: white; border: 1px solid black; border-radius: 5px; cursor: pointer;">Submit</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
